@@ -90,12 +90,12 @@ query_limit_example)](https://github.com/GoogleCloudPlatform/java-docs-samples/b
 
 ## What's next?
 
-* Learn the [common restrictions](queries-restrictions.md) for queries on
-Datastore. * Learn about [query cursors](query-cursors.md), which allow an
+* Learn the [common restrictions](queries-restrictions) for queries on
+Datastore. * Learn about [query cursors](query-cursors), which allow an
 application to retrieve a query's results in convenient batches. * [Understand
-data consistency](data-consistency.md) and how data consistency works with
+data consistency](data-consistency) and how data consistency works with
 different types of queries on Datastore. * Learn the [basic syntax and structure
-of queries](queries.md) for Datastore.
+of queries](queries) for Datastore.
 
 We recommend using the
 <a href="/appengine/docs/standard/services/ndb">NDB Client Library for Datastore</a>,

@@ -17,7 +17,7 @@
 # Runtime support schedule
 
 This page provides key dates for standard environment language runtimes as
-described in the [Runtime lifecycle](runtime-lifecycle.md) page.
+described in the [Runtime lifecycle](runtime-lifecycle) page.
 
 Based on qualification and stability of releases, availability and key dates
 might be delayed. Revisit this page to stay up to date.
@@ -30,5 +30,5 @@ might be delayed. Revisit this page to stay up to date.
 | Java 21 | Ubuntu 22.04     | `java21`     | Sept 2031       |    |        |
 | Java 17 | Ubuntu 22.04     | `java17`     | Oct 2027       |    |        |
 | Java 11 | Ubuntu 18.04     | `java11`     | 2024-10-31  | 2025-10-31    |        |
-| Java 8  | [App Engine first-generation](../../overview.md) | `java8` | 2024-01-31| 2026-01-31 | 2027-01-31 |
+| Java 8  | [App Engine first-generation](../../overview) | `java8` | 2024-01-31| 2026-01-31 | 2027-01-31 |
 

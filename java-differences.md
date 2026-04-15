@@ -20,7 +20,7 @@ This page covers instructions for migrating from the [first-generation to the
 second-generation](https://cloud.google.com/appengine/docs/standard/runtimes)
 Java runtimes. To upgrade your second-generation app to use the latest supported
 version of Java, see [Upgrade an existing
-application](standard/java-gen2/upgrade-java-runtime.md).
+application](standard/java-gen2/upgrade-java-runtime).
 
 Java 8 is <a
 href="/appengine/docs/standard/lifecycle/runtime-lifecycle#deprecated">deprecated</a>.
@@ -105,7 +105,7 @@ package your
 
 The following lists some changes you may have to make to your existing App
 Engine Java 8 app and your [deployment
-process](testing-and-deploying-your-app.md) in order to use the
+process](testing-and-deploying-your-app) in order to use the
 second-generation Java runtimes:
 
 * [Download gcloud CLI](https://cloud.google.com/sdk/docs/).
@@ -114,13 +114,13 @@ second-generation Java runtimes:
 plugin](https://cloud.google.com/appengine/docs/standard/java/tools/migrate-maven)
 or the [gcloud CLI-based Gradle
 plugin](https://cloud.google.com/appengine/docs/standard/java/tools/migrate-gradle).
-* [Install the App Engine API JAR if you are using the legacy bundled services.](standard/java-gen2/services/access.md#installing)
+* [Install the App Engine API JAR if you are using the legacy bundled services.](standard/java-gen2/services/access#installing)
 * [Migrate your XML files to the equivalent `yaml` files](#migrating_xml_to_yaml_file_formats).
 
 Note: If you are planning to use the [App Engine legacy bundled
-services](standard/java-gen2/services/access.md) for the second-generation Java
+services](standard/java-gen2/services/access) for the second-generation Java
 runtimes, you must maintain an
-[`appengine-web.xml`](standard/java-gen2/config/appref-xml.md) file (rather than
+[`appengine-web.xml`](standard/java-gen2/config/appref-xml) file (rather than
 `app.yaml`) to configure your second-generation Java runtime apps.
 
 ## Key differences between the Java 8 and the second-generation Java runtimes
@@ -179,16 +179,16 @@ Jetty in the same way as in the Java 8 runtime.
 runtimes, app logs are no longer bundled with the request logs but are separated
 in different records. To learn more about reading and writing logs in the
 second-generation Java runtimes, see the [logging
-guide](standard/writing-application-logs.md).
+guide](standard/writing-application-logs).
 
 3. To configure a non-threadsafe app in the
 second-generation Java runtime, similar to setting
 `<threadsafe>false</threadsafe>` in Java 8, set max concurrency to 1 in either
-your [`app.yaml`](standard/reference/app-yaml.md#max_concurrent_requests) file,
+your [`app.yaml`](standard/reference/app-yaml#max_concurrent_requests) file,
 or
-[`appengine-web.xml`](standard/java-gen2/config/appref-xml.md#automatic_scaling_max_concurrent_requests)
+[`appengine-web.xml`](standard/java-gen2/config/appref-xml#automatic_scaling_max_concurrent_requests)
 file if using the [legacy bundled
-services](standard/java-gen2/services/access.md#migration).
+services](standard/java-gen2/services/access#migration).
 
 4. Google doesn't support the DataNucleus library in the second-generation runtimes. Newer versions of DataNucleus
 are backwards incompatible with the versions used in Java 8. To access Cloud
@@ -234,7 +234,7 @@ application request headers.
 
 The second-generation Java runtimes don't include any web-serving framework
 unless you are using the [legacy bundled
-services](standard/java-gen2/services/access.md). This means that you can use a
+services](standard/java-gen2/services/access). This means that you can use a
 framework other than a servlet-based framework. If you are using the legacy
 bundled services, the second-generation Java runtimes provide the Jetty
 web-serving framework.
@@ -266,7 +266,7 @@ files.
 
 To migrate your `xml` files automatically:
 
-1. You must have [gcloud CLI version 226.0.0 or later](standard/setting-up-environment.md).
+1. You must have [gcloud CLI version 226.0.0 or later](standard/setting-up-environment).
     To update to the latest version:
 
         gcloud components update
@@ -322,7 +322,7 @@ To manually migrate your `xml` files to `yaml` files:
           </cron>
         </cronentries>
 
-    For more information, see the [`cron.yaml` reference](scheduling-jobs-with-cron-yaml.md)
+    For more information, see the [`cron.yaml` reference](scheduling-jobs-with-cron-yaml)
     documentation.
 
 * {`dispatch.yaml`}
@@ -359,7 +359,7 @@ To manually migrate your `xml` files to `yaml` files:
           </dispatch>
         </dispatch-entries>
 
-    For more information, see the [`dispatch.yaml` reference](dispatch-yaml.md)
+    For more information, see the [`dispatch.yaml` reference](dispatch-yaml)
     documentation
 
 * {`index.yaml`}
@@ -401,7 +401,7 @@ To manually migrate your `xml` files to `yaml` files:
            </datastore-index>
         </datastore-indexes>
 
-    For more information, see the [`index.yaml` reference](configuring-datastore-indexes-with-index-yaml.md)
+    For more information, see the [`index.yaml` reference](configuring-datastore-indexes-with-index-yaml)
     documentation.
 
 * {`queue.yaml`}

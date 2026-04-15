@@ -99,7 +99,7 @@ effort.
 
 ## What's next
 
-- Read about [push queues](push/index.md)
+- Read about [push queues](push/index)
 
 - Read about
-[pull queues](pull/index.md)
+[pull queues](pull/index)

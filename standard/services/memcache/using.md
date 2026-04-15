@@ -29,7 +29,7 @@ handle concurrent writes using the low-level App Engine memcache API for Java.
 It also describes how to use the App Engine memcache Python API to set and
 retrieve cached values and use the compare-and-set feature to handle concurrent
 write requests to the same memcache key. To learn more about memcache, read the
-[Memcache Overview](index.md).
+[Memcache Overview](index).
 
 ## Configure memcache
 
@@ -289,7 +289,7 @@ Learn more about `add()` and other methods for setting values in the [memcache
 Python API
 documentation](https://cloud.google.com/appengine/docs/standard/python3/reference/services/bundled/google/appengine/api/memcache/add).
 
-See other examples of caching values in [Memcache Examples](examples.md).
+See other examples of caching values in [Memcache Examples](examples).
 
 ### Look up cached values
 
@@ -384,11 +384,11 @@ could occur is if there are more requests trying to update the counter than the
 memcache service can process in real time.
 
 Learn more about compare and set in the [Memcache
-Overview](index.md#compare_and_set).
+Overview](index#compare_and_set).
 
 ## What's next
 
-+   Learn more about memcache in the [Memcache Overview](index.md).
++   Learn more about memcache in the [Memcache Overview](index).
 
 +   Refer to the [Memcache API Reference](https://cloud.google.com/appengine/docs/standard/go/reference/services/bundled/latest/memcache).
 +   Refer to the documentation for the [low-level memcache
@@ -401,4 +401,4 @@ Overview](index.md#compare_and_set).
     and
     [Memcached](https://php.net/manual/en/book.memcached.php)
     APIs.
-+   See code examples of using memcache in Python in [Memcache Examples](examples.md).
++   See code examples of using memcache in Python in [Memcache Examples](examples).

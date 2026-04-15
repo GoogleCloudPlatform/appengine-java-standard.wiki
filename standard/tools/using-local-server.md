@@ -22,14 +22,14 @@ with the development tools that you usually use.
 
 Note: You can't use the latest version of `dev_appserver.py` to locally run your
 applications for runtimes that reached [end of
-support](../lifecycle/support-schedule.md).
+support](../lifecycle/support-schedule).
 
-The [gcloud CLI for Java](../setting-up-environment.md) includes a local
+The [gcloud CLI for Java](../setting-up-environment) includes a local
 development server for testing your application on your computer. The local
 development server emulates the App Engine Java runtime environment and all of
 its services, including Datastore.
 
-Warning: The standalone SDK is [shut down](../../sdk-gcloud-migration.md) and
+Warning: The standalone SDK is [shut down](../../sdk-gcloud-migration) and
 the local development server commands have changed. The instructions below
 assume you have installed [gcloud CLI](https://cloud.google.com/sdk/docs/).
 
@@ -37,7 +37,7 @@ assume you have installed [gcloud CLI](https://cloud.google.com/sdk/docs/).
 
 For information about setting your system properties and environment variables
 for your app, see [How Requests are
-Handled](../../how-requests-are-handled.md#environment).
+Handled](../../how-requests-are-handled#environment).
 
 You can also run the development web server from a command prompt. The command
 to run is in the SDK's `google-cloud-sdk/bin/` directory.
@@ -83,7 +83,7 @@ will still be available the next time you run the web server.  To clear the
 contents of the Datastore, shut down the server, then delete this file.
 
 As described in [Datastore Index
-Configuration](../../configuring-datastore-indexes-with-index-yaml.md), the
+Configuration](../../configuring-datastore-indexes-with-index-yaml), the
 development server can generate configuration for Datastore indexes needed by
 your application, determined from the queries it performs while you are testing
 it.  This generates a file named `datastore-indexes-auto.xml` in the directory
@@ -125,12 +125,12 @@ error.
 Note: If you require strong consistency for your query results, you need to use
 an ancestor query limiting the results to a single entity group. For more
 information, see [Structuring data for strong
-consistency](../../structuring_for_strong_consistency.md).
+consistency](../../structuring_for_strong_consistency).
 
 ### Specifying the Automatic ID Allocation Policy
 
 You can configure how the local Datastore assigns [automatic entity
-IDs](../../entities.md#Assigning_identifiers).
+IDs](../../entities#Assigning_identifiers).
 
 The following automatic ID allocation policies are supported in the development
 server:
@@ -189,11 +189,11 @@ To access the console, visit the URL `/_ah/admin` on your server:
 ## Command-Line Arguments
 
 For the local development server command options, see
-[here](../../local-devserver-command.md).
+[here](../../local-devserver-command).
 
 Note: You can't use the latest version of `dev_appserver.py` to locally run your
 applications for runtimes that reached [end of
-support](../lifecycle/support-schedule.md).
+support](../lifecycle/support-schedule).
 
 The [gcloud CLI](https://cloud.google.com/sdk/docs/) includes a local
 development server (`dev_appserver.py`). You can use the local development
@@ -248,7 +248,7 @@ installed gcloud CLI, for example:
 ## Run the local development server
 
 After [setting up the local development server](#set-up) and creating the
-[`app.yaml`](../reference/app-yaml.md) configuration file for your app, you can
+[`app.yaml`](../reference/app-yaml) configuration file for your app, you can
 use the `dev_appserver.py` command to run your app locally.
 
 To start the local development server:
@@ -454,7 +454,7 @@ The local development server simulates the App Engine Cloud Datastore using a
 local file that persists between invocations of the local server.
 
 For more information on indexes and `index.yaml`, see the [Cloud Datastore
-Indexes](../../configuring-datastore-indexes-with-index-yaml.md) page.
+Indexes](../../configuring-datastore-indexes-with-index-yaml) page.
 
 ### Browse the local Cloud Datastore
 
@@ -565,10 +565,10 @@ proxy server for accessing websites.
 
 ## Use the Users service
 
-App Engine provides a [Users service](../../index.md) to simplify authentication
+App Engine provides a [Users service](../../index) to simplify authentication
 and authorization for your application. The local development server [simulates
 the behavior of Google
-Accounts](../../index.md#Google_accounts_and_the_development_server) with its
+Accounts](../../index#Google_accounts_and_the_development_server) with its
 own sign-in and sign-out pages.
 
 While running under the local development server, the
@@ -589,4 +589,4 @@ While running under the local development server, the functions return URLs for
 ## Command-line arguments
 
 For the local development server command options, see [Local development server
-options](../../local-devserver-command.md).
+options](../../local-devserver-command).

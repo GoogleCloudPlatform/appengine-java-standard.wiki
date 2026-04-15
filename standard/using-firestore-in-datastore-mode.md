@@ -133,7 +133,7 @@ emulator can generate indexes](https://cloud.google.com/datastore/docs/tools/)
 when you run tests.
 
 You can also add the indexes to your app's `index.yaml` file
-[manually](../configuring-datastore-indexes-with-index-yaml.md) if you do not
+[manually](../configuring-datastore-indexes-with-index-yaml) if you do not
 run local tests or your tests do not include complex queries.
 
 ## Setting database permissions
@@ -145,7 +145,7 @@ To manage these permissions, each App Engine app uses a [default service
 account](https://cloud.google.com/appengine/docs/standard/default-service-account)
 that gives full read and write access to Datastore mode and Cloud Firestore
 databases in the same project as the app. You can [change the permissions of the
-default service account](../access-control.md#modify-service-account), but your
+default service account](../access-control#modify-service-account), but your
 app may lose access unless you assign an IAM role with the [required
 permissions](https://cloud.google.com/datastore/docs/access/iam#required_permissions).
 
@@ -185,4 +185,4 @@ If you are using the Datastore mode emulator, dev_appserver will display:
 
 Datastore mode offers a free quota with daily limits. Paid accounts offer
 unlimited storage, read, and write operations. More information is available on
-the [Datastore Quotas](quotas.md#Datastore) page.
+the [Datastore Quotas](quotas#Datastore) page.

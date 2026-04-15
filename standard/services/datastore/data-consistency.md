@@ -36,8 +36,8 @@ while strongly consistent queries are always transactionally consistent.
 Queries return their results with different levels of consistency guarantee,
 depending on the nature of the query:
 
-- [Ancestor queries](queries.md#ancestor_queries)
-(those within an [entity group](entities.md#Ancestor_paths)) are strongly
+- [Ancestor queries](queries#ancestor_queries)
+(those within an [entity group](entities#Ancestor_paths)) are strongly
 consistent by default, but can instead be made eventually consistent by setting
 the Datastore read policy (see below).
 - Non-ancestor queries are always eventually consistent.
@@ -96,11 +96,11 @@ DatastoreService datastore = DatastoreServiceFactory.getDatastoreService(datasto
 ## What's next?
 
 * [Learn how to specify what a query returns and further control query
-results](retrieving-query-results.md). * Learn the [common
-restrictions](queries-restrictions.md) for queries on Datastore. * Learn about
-[query cursors](query-cursors.md), which allow an application to retrieve a
+results](retrieving-query-results). * Learn the [common
+restrictions](queries-restrictions) for queries on Datastore. * Learn about
+[query cursors](query-cursors), which allow an application to retrieve a
 query's results in convenient batches. * Learn the [basic syntax and structure
-of queries](queries.md) for Datastore.
+of queries](queries) for Datastore.
 
 We recommend using the
 <a href="/appengine/docs/standard/services/ndb">NDB Client Library for Datastore</a>,

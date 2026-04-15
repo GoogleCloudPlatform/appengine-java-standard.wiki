@@ -93,7 +93,7 @@ per guestbook, but it also limits changes to the guestbook to no more than 1
 write per second (the supported limit for entity groups). If your application is
 likely to encounter heavier write usage, you might need to consider using other
 means: for example, you might put recent posts in a
-[memcache](../memcache/index.md) with an expiration and display a mix of recent
+[memcache](../memcache/index) with an expiration and display a mix of recent
 posts from the memcache and Datastore, or you might cache them in a cookie, put
 some state in the URL, or something else entirely. The goal is to find a caching
 solution that provides the data for the current user for the period of time in

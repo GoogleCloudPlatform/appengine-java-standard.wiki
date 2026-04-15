@@ -32,12 +32,12 @@ support window:
 * Runtime components are regularly updated with security and bug fixes.
 * To maintain stability, App Engine avoids implementing breaking features
 or changes into the runtime. Breaking changes will be announced in advance on
-the runtime-specific [release notes](../resources.md#release-notes).
+the runtime-specific [release notes](../resources#release-notes).
 
 When a language version is no longer actively maintained by the respective
 community, App Engine will also stop providing maintenance and support for that
 language runtime. Before a runtime reaches the end of support phase as described
-in the [runtimes support schedule](support-schedule.md), Google will provide a
+in the [runtimes support schedule](support-schedule), Google will provide a
 notification to customers.
 
 Google may make changes to any runtime's support schedule or lifecycle in
@@ -88,7 +88,7 @@ For details, see the migration guides:
 * [Migrate from Python 2.7 to the latest Python runtime](https://cloud.google.com/appengine/docs/standard/python3/python-differences)
 * [Migrate from PHP 5 to the latest PHP runtime](https://cloud.google.com/appengine/docs/standard/php-gen2/php-differences)
 * [Migrate from Go 1.11 to the latest Go runtime](https://cloud.google.com/appengine/docs/standard/go/go-differences)
-* [Migrate from Java 8 to the latest Java runtime](../../java-differences.md)
+* [Migrate from Java 8 to the latest Java runtime](../../java-differences)
 
 In certain cases, Google may permit your Organization to re-enable deployments
 in unsupported runtimes, subject to service specific terms and conditions.
@@ -111,7 +111,7 @@ Applications that continue to use a decommissioned runtime may be disabled
 without further notice. You must choose a more up-to-date runtime to deploy your
 application.
 
-See the runtimes [support schedule](support-schedule.md) for key dates.
+See the runtimes [support schedule](support-schedule) for key dates.
 
 [^1]: In certain cases, Google may permit your organization to re-enable
 deployments for legacy runtimes using an [organization

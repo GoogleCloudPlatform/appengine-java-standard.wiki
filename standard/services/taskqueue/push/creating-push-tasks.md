@@ -73,7 +73,7 @@ service and handler will ultimately perform the task.
 
 The target specifies the service that will receive the HTTP request to perform
 the task. It is a string that specifies a service/version/instance in any one of
-the [canonical forms](../../../../how-requests-are-routed.md#routing_via_url).
+the [canonical forms](../../../../how-requests-are-routed#routing_via_url).
 The most often-used forms are:
 
         service
@@ -109,7 +109,7 @@ ways to set the target for a task:
     function. See the example above.
 
 + Include a `target` directive when you define a queue in the
-      `queue.yaml`, as in the [definition](creating-push-queues.md) of `queue-blue`.
+      `queue.yaml`, as in the [definition](creating-push-queues) of `queue-blue`.
       All tasks added to a queue with a `target` will use that target, even if
       a different target was assigned to the task at construction time.
 
@@ -228,16 +228,16 @@ You can enqueue a task as part of a Cloud Datastore transaction, such that the
 task is only enqueued—and guaranteed to be enqueued—if the transaction is
 committed successfully. Tasks added in a
 
-[transaction](../../datastore/transactions.md)
+[transaction](../../datastore/transactions)
 
 [transaction](../../ndb/transactions.html) are considered to be a part of it and
 have the same level of
-[transaction](../../datastore/transactions.md#isolation_and_consistency)
+[transaction](../../datastore/transactions#isolation_and_consistency)
 
 [transaction](../../ndb/transactions.html) .
 
 An application cannot insert more than five transactional tasks into [task
-queues](../index.md) during a single transaction. Transactional tasks must not
+queues](../index) during a single transaction. Transactional tasks must not
 have user-specified names.
 
 The following code sample demonstrates how to insert transactional tasks into a
@@ -327,7 +327,7 @@ deserializing your parameters.
 
 To use this library, you need to add the `deferred` builtin to `app.yaml`. For
 more information, see the [Built-in Handlers
-section](../../../reference/app-yaml.md#builtins) of the `app.yaml` reference.
+section](../../../reference/app-yaml#builtins) of the `app.yaml` reference.
 
 To use the `deferred` library, simply pass the function and its arguments to
 `deferred.defer()`:
@@ -341,11 +341,11 @@ it to the task queue. When the task is executed, the `deferred` library executes
 By default, push queues use the current namespace as set in the namespace
 manager at the time the task is created. If your application uses multitenancy,
 see the [Namespaces
-API](../../multitenancy/multitenancy.md#Using_namespaces_with_the_Task_Queue).
+API](../../multitenancy/multitenancy#Using_namespaces_with_the_Task_Queue).
 
 ## What's next
 
-- Learn how to [create task handlers](creating-handlers.md).
+- Learn how to [create task handlers](creating-handlers).
 
 [jtb]:
 /appengine/docs/standard/java-gen2/reference/services/bundled/latest/com.google.appengine.api.taskqueue.TaskOptions.Builder

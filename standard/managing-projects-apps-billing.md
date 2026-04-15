@@ -22,7 +22,7 @@ Google Cloud resources.
 You can perform all of your administrative tasks from the gcloud CLI and the App
 Engine Admin API, including the common tasks covered in this topic.
 
-Before you can [deploy your apps](../testing-and-deploying-your-app.md) to the
+Before you can [deploy your apps](../testing-and-deploying-your-app) to the
 App Engine standard environment, you typically need to create or set up the
 following:
 
@@ -35,22 +35,22 @@ following:
 You can select or create a new Google Cloud project and App Engine application
 to create and manage a collection of settings, credentials, and your app's
 metadata. App Engine requires all projects to enable billing, but you will only
-be charged if a project exceeds its [free quota](quotas.md).
+be charged if a project exceeds its [free quota](quotas).
 
-Only the [Owner role](../access-control.md) has privileges to create an App
+Only the [Owner role](../access-control) has privileges to create an App
 Engine application in a Google Cloud project and that application must exist
 before any other account can perform tasks on that application. For example, the
 App Engine application must be created before an account with the App Engine
 Deployer role can deploy an app using a service account.
 
 Important: Each Google Cloud project can contain only a single App Engine
-application, and once created you cannot change the [location](../locations.md)
+application, and once created you cannot change the [location](../locations)
 of your App Engine application.
 
 * {gcloud}
 
     After installing
-    [gcloud CLI](setting-up-environment.md),
+    [gcloud CLI](setting-up-environment),
     an account with the Google Cloud project Owner role can run the following
     `gcloud` commands to create a Google Cloud project and App Engine
     application:
@@ -132,7 +132,7 @@ of your App Engine application.
            data-modal-dialog-id="modal-dialog">
            More information about App Engine locations<i
            class="material-icons">help_outline</i></a>
-        1.  Select a [service account](configure-service-accounts.md)
+        1.  Select a [service account](configure-service-accounts)
             for your app from **Identity and API access**.
         1. Select or create a billing account to enable billing in your project.
 
@@ -141,7 +141,7 @@ of your App Engine application.
 ## Enabling billing
 
 To deploy your apps, you must enable billing. Your account will not be charged
-if you stay within your [free quota](quotas.md). If your application needs
+if you stay within your [free quota](quotas). If your application needs
 resources that exceed the free quota, you will be charged for the additional
 usage.
 

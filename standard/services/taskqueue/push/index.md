@@ -54,24 +54,24 @@ When working with push queues, at a minimum, you'll need to do the following
 things:
 
 - [Create tasks
-programmatically](creating-push-tasks.md) and add them to the default push
+programmatically](creating-push-tasks) and add them to the default push
 queue, or to one or more named push queues that you have created.
 - [Write a
-handler](creating-handlers.md) that processes a task's request, and assign the
+handler](creating-handlers) that processes a task's request, and assign the
 handler to an App Engine service.
 
 Optionally, you can also:
 
 - [Create and customize multiple
-queues](creating-push-queues.md) to perform multiple tasks efficiently.
-- [Monitor and manage](creating-push-queues.md#monitoring_queues_in_the_console_name_short) your push queues in the Google Cloud console.
+queues](creating-push-queues) to perform multiple tasks efficiently.
+- [Monitor and manage](creating-push-queues#monitoring_queues_in_the_console_name_short) your push queues in the Google Cloud console.
 
 When you use push queues, your application is subject to additional
 [quotas](https://cloud.google.com/appengine/docs/quotas#Task_Queue).
 
 ## What's next
 
-- Learn how to [create push queues](creating-push-queues.md).
-- Learn how to [create tasks](creating-push-tasks.md).
-- Learn about [writing handlers](creating-handlers.md).
-- Look at an [example](example.md).[example](https://github.com/GoogleCloudPlatform/python-docs-samples/tree/master/appengine/standard/taskqueue/counter).
+- Learn how to [create push queues](creating-push-queues).
+- Learn how to [create tasks](creating-push-tasks).
+- Learn about [writing handlers](creating-handlers).
+- Look at an [example](example).[example](https://github.com/GoogleCloudPlatform/python-docs-samples/tree/master/appengine/standard/taskqueue/counter).

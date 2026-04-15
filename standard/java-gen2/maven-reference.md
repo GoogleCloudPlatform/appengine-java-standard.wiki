@@ -19,7 +19,7 @@
 After you
 
 [add the gcloud CLI-based App Engine Maven plugin to your
-project](../../using-maven.md#adding_the_maven_plugin_to_an_existing_project_optional)
+project](../../using-maven#adding_the_maven_plugin_to_an_existing_project_optional)
 , the following App Engine-specific Maven goals are available:
 
 <table>
@@ -96,7 +96,7 @@ Note: The goals
 and
 [`appengine:stop`](https://cloud.google.com/appengine/docs/legacy/standard/java/maven-reference#appenginestop)
 only apply to apps that use the legacy bundled services and deploy with an
-[`appengine-web.xml`](config/appref-xml.md) file in the standard environment.
+[`appengine-web.xml`](config/appref-xml) file in the standard environment.
 
 For more information on how to set up and use Maven, see
 

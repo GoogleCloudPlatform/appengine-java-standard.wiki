@@ -58,7 +58,7 @@ GitHub](https://github.com/GoogleCloudPlatform) repository.
 
 1. Install the latest release of Java.
 
-See [Java runtime environment](java-gen2/runtime.md) for a list of the supported
+See [Java runtime environment](java-gen2/runtime) for a list of the supported
 versions.
 
 1. Install and initialize the [gcloud CLI](https://cloud.google.com/sdk/docs/install)
@@ -72,7 +72,7 @@ By downloading, you agree to be bound by the
 App Engine.
 
 1. Install the [gcloud component](https://cloud.google.com/sdk/docs/managing-components) that includes the
-App Engine extension for a [supported](lifecycle/support-schedule.md#java) Java
+App Engine extension for a [supported](lifecycle/support-schedule#java) Java
 version. If you used the `apt` or `yum` package managers to install the gcloud
 CLI, [use those same package managers to install the gcloud CLI
 component](https://cloud.google.com/sdk/docs/components#external_package_managers).
@@ -90,8 +90,8 @@ libraries, and tools in the [Google Cloud
 GitHub](https://github.com/GoogleCloudPlatform) repository. * Install tools. You
 can use the Maven or Gradle plugins to
     build, deploy, and manage your Java services:
-    * [Apache Maven and the App Engine Plugin](java-gen2/using-maven.md)
-    * [Gradle and the App Engine Plugin](java-gen2/using-gradle.md)
+    * [Apache Maven and the App Engine Plugin](java-gen2/using-maven)
+    * [Gradle and the App Engine Plugin](java-gen2/using-gradle)
 
      Note that you must also configure access for Cloud Build.
 
@@ -99,7 +99,7 @@ can use the Maven or Gradle plugins to
      service into a container before that container is deployed to
      App Engine. Cloud Build does not have permission to deploy
      Java apps by default. After you
-     [create you Google Cloud project](managing-projects-apps-billing.md)
+     [create you Google Cloud project](managing-projects-apps-billing)
      so you need to [give Cloud Build permission to deploy your
      services](https://cloud.google.com/build/docs/securing-builds/set-service-account-permissions#granting_additional_access)
      to your Google Cloud project. Note that Cloud Build builds each

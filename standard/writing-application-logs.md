@@ -264,6 +264,6 @@ outside the App Engine instance and doesn't get throttled.
 
 ## What's next
 
-*   See [Monitor and alert latency](../monitoring-and-alerting-latency.md)
+*   See [Monitor and alert latency](../monitoring-and-alerting-latency)
     to learn how to use Cloud Logging to view logs for debugging errors, and
     how to use Cloud Trace to understand app latency.

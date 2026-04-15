@@ -22,7 +22,7 @@ Engine provides a Gradle plugin that you can use to build and deploy your app to
 App Engine.
 
 Note: For information about other ways to build and deploy your app, see
-[Testing and deploying your app](../../testing-and-deploying-your-app.md).
+[Testing and deploying your app](../../testing-and-deploying-your-app).
 
 ## Before you begin
 
@@ -33,7 +33,7 @@ Note: For information about other ways to build and deploy your app, see
 1. [Install git](https://git-scm.com/)
 
 1. If you haven't already done so, follow the steps in this
-[guide](../setting-up-environment.md) to download the gcloud CLI, create your
+[guide](../setting-up-environment) to download the gcloud CLI, create your
 Google Cloud project, and initialize your App Engine app.
 
 1. Install the gcloud CLI `app-engine-java` component:
@@ -90,9 +90,9 @@ To create a new project:
 
         + app/src/main/docker/Dockerfile (optional for [custom runtimes](https://cloud.google.com/appengine/docs/flexible/custom-runtimes/build))
         + Java classes
-        + Java [testing classes](../../localunittesting.md)
+        + Java [testing classes](../../localunittesting)
 
-See [Set up your development environment](../setting-up-environment.md) for an
+See [Set up your development environment](../setting-up-environment) for an
 overview of a Java App Engine project.
 
 ## Testing your application with the development server

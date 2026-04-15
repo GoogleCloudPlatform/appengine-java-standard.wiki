@@ -18,10 +18,10 @@
 
 Pull Queues is not supported for this runtime.
 
-Once you have [created a pull queue](creating-pull-queues.md), you can create
+Once you have [created a pull queue](creating-pull-queues), you can create
 tasks and add them to the queue.
 
-First you need the [name](../../../reference/queueref.md#name) of the queue,
+First you need the [name](../../../reference/queueref#name) of the queue,
 which is defined in `queue.xml`.`queue.yaml`.
 
 Then you set `Method` to `PULL`.
@@ -51,4 +51,4 @@ add_task)](https://github.com/GoogleCloudPlatform/java-docs-samples/blob/2e5996c
 
 ## What's next
 
-- Learn how to [lease tasks](leasing-pull-tasks.md).
+- Learn how to [lease tasks](leasing-pull-tasks).

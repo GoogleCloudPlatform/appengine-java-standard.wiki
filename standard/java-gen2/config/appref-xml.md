@@ -20,12 +20,12 @@ Note: If you use legacy bundled services and want to upgrade to Java 25, you can
 choose to continue using `javax.servlet.*` APIs only if your apps run on Java
 Enterprise Edition 8 (EE 8). You must update your `appengine-web.xml` file if
 you choose to remain on EE 8. To learn more about your configuration options,
-see [Upgrade an existing application](../upgrade-java-runtime.md).
+see [Upgrade an existing application](../upgrade-java-runtime).
 
 You should use the `appengine-web.xml` file for configuring your app only if you
 are migrating an existing app from the App Engine Java 8 runtime to the latest
 supported Java version and you want to [use the legacy bundled
-services](../services/access.md). If you are using an `appengine-web.xml` in
+services](../services/access). If you are using an `appengine-web.xml` in
 your project, the `app.yaml` is automatically generated for you at deployment.
 
 App Engine Java applications use a configuration file, named
@@ -854,7 +854,7 @@ application should scale.
 
 For a comparison of the performance features of the scaling types, see [Scaling
 dynamic
-instances](../../../how-instances-are-managed.md#scaling_dynamic_instances).
+instances](../../../how-instances-are-managed#scaling_dynamic_instances).
 
 <table class="fixed">
 <thead>
@@ -1237,7 +1237,7 @@ following table.
 
 The defaults for staging options are different depending on whether you use
 gcloud CLI-based tooling, such as the gcloud CLI, or the gcloud CLI-based
-[Maven](../using-maven.md), [Gradle](../using-gradle.md), or
+[Maven](../using-maven), [Gradle](../using-gradle), or
 [IntelliJ](https://cloud.google.com/tools/intellij/docs/) plugins.
 
 Staging element          |  App Engine SDK-based defaults -|  gcloud CLI-based

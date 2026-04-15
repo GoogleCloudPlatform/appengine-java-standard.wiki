@@ -22,7 +22,7 @@ Engine standard environment.
 These instructions use Apache Maven to build, run, and deploy a sample app.
 
 For details about installing Maven, see [Using Apache Maven and the App Engine
-plugin](../../using-maven.md).
+plugin](../../using-maven).
 
 ## Declare and manage dependencies
 

@@ -150,11 +150,11 @@ when they are used in a query.
 ## What's next?
 
 * [Learn how to specify what a query returns and further control query
-results](retrieving-query-results.md). * Learn the [common
-restrictions](queries-restrictions.md) for queries on Datastore. * [Understand
-data consistency](data-consistency.md) and how data consistency works with
+results](retrieving-query-results). * Learn the [common
+restrictions](queries-restrictions) for queries on Datastore. * [Understand
+data consistency](data-consistency) and how data consistency works with
 different types of queries on Datastore. * Learn the [basic syntax and structure
-of queries](queries.md) for Datastore.
+of queries](queries) for Datastore.
 
 We recommend using the
 <a href="/appengine/docs/standard/services/ndb">NDB Client Library for Datastore</a>,

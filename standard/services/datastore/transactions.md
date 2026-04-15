@@ -134,7 +134,7 @@ explicitly committed or rolled back.
 ### Entity groups
 
 Every entity belongs to an [*entity
-group*](entities.md#Transactions_and_entity_groups), a set of one or more
+group*](entities#Transactions_and_entity_groups), a set of one or more
 entities that can be manipulated in a single transaction. Entity group
 relationships tell App Engine to store several entities in the same part of the
 distributed network. A transaction sets up Datastore operations for an entity
@@ -192,7 +192,7 @@ Cloud Datastore imposes restrictions on what can be done inside a single
 transaction.
 
 All Datastore operations in a transaction must operate on entities in the same
-[entity group](entities.md#Transactions_and_entity_groups) if the transaction is
+[entity group](entities#Transactions_and_entity_groups) if the transaction is
 a single-group transaction, or on entities in a maximum of twenty-five entity
 groups if the transaction is a cross-group transaction. This includes querying
 for entities by ancestor, retrieving entities by key, updating entities, and
@@ -212,7 +212,7 @@ checks the last update time for the entity groups used in the transaction. If it
 has changed since the initial check, an exception is thrown an error is
 returned.
 
-An app can perform a [query](queries.md) during a transaction, but only if it
+An app can perform a [query](queries) during a transaction, but only if it
 includes an ancestor filter. An app can also get Datastore entities by key
 during a transaction. You can prepare keys prior to the transaction, or you can
 build keys inside the transaction with key names or IDs.
@@ -345,8 +345,8 @@ committing changes to additional entity groups outside of the transaction if and
 only if the transaction succeeds.
 
 An application cannot insert more than five [transactional
-tasks](../taskqueue/push/creating-push-tasks.md#enqueuing_tasks_in_cloud_datastore_transactions)
-into [task queues](../taskqueue/index.md) during a single transaction.
+tasks](../taskqueue/push/creating-push-tasks#enqueuing_tasks_in_cloud_datastore_transactions)
+into [task queues](../taskqueue/index) during a single transaction.
 Transactional tasks must not have user-specified names.
 
 [View `TransactionsTest.java` on GitHub (region:

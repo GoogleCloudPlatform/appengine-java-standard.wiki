@@ -20,7 +20,7 @@ Note: If you use legacy bundled services and want to upgrade to Java 25, you can
 choose to continue using `javax.servlet.*` APIs only if your apps run on Java
 Enterprise Edition 8 (EE8). You must update your `appengine-web.xml` file if you
 choose to remain on EE8. To learn more about your configuration options, see
-[Upgrade an existing application](../upgrade-java-runtime.md).
+[Upgrade an existing application](../upgrade-java-runtime).
 
 Java web applications use a deployment descriptor file to determine how URLs map
 to servlets, which URLs require authentication, and other information. This file
@@ -52,7 +52,7 @@ The following `web.xml` example maps all URL paths (`/*`) to the servlet class
 Java EE 8. To use the latest supported version on the default configuration, you
 must update your application servlets and dependencies to include the `Jakarta`
 namespace. To learn more about your configuration options, see [Upgrade an
-existing application](../upgrade-java-runtime.md).
+existing application](../upgrade-java-runtime).
 
 * { Jakarta EE 11 }
 
@@ -158,7 +158,7 @@ JavaScript, are handled separately from paths mentioned in the deployment
 descriptor. A request for a URL path that matches a path to a file in the WAR
 that's considered a static file will serve the file, regardless of servlet and
 filter mappings in the deployment descriptor. You can exclude files from those
-treated as static files using the [appengine-web.xml](appref-xml.md) file.
+treated as static files using the [appengine-web.xml](appref-xml) file.
 
 The servlet can access its initialization parameters by getting its servlet
 configuration using its own `getServletConfig()` method, then calling the
@@ -208,7 +208,7 @@ Library](https://www.oracle.com/java/technologies/jstl-documentation.html)
 ## Security and authentication
 
 An App Engine application can use Google Accounts for user authentication. The
-app can use [the Google Accounts API](../../../index.md) to detect whether the
+app can use [the Google Accounts API](../../../index) to detect whether the
 user is signed in, get the currently signed-in user's email address, and
 generate sign-in and sign-out URLs. An app can also specify access restrictions
 for URL paths based on Google Accounts, using the deployment descriptor.
@@ -258,7 +258,7 @@ private messages.
 
 Note: To use G Suite domains with HTTPS, you must first [activate and configure
 SSL for App Engine with your
-domain](../../../securing-custom-domains-with-ssl.md). Otherwise, users
+domain](../../../securing-custom-domains-with-ssl). Otherwise, users
 attempting to view pages via HTTPS on your domain will likely see timeouts,
 errors, or warnings.
 
@@ -354,7 +354,7 @@ on EE8, and version 17 and earlier. To use the latest supported version on the
 default configuration, you must update your application servlets and
 dependencies to include the `Jakarta` namespace. To learn more about your
 configuration options, see [Upgrade an existing
-application](../upgrade-java-runtime.md).
+application](../upgrade-java-runtime).
 
 * { v21 and later (EE10) }
 

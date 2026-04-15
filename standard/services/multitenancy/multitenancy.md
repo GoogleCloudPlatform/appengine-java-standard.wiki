@@ -22,7 +22,7 @@ The Namespaces API is used with used with other App Engine services.
 
 The Namespaces API allows you to easily enable [multitenancy](index) in your
 application, simply by selecting a namespace string for each tenant in
-[`web.xml`](../../java-gen2/config/webxml.md)
+[`web.xml`](../../java-gen2/config/webxml)
 
 in `appengine_config.py`
 
@@ -40,8 +40,8 @@ with other App Engine tools and APIs.
 
 using the `namespace_manager` package. The namespace manager allows you to set a
 current namespace for [namespace-enabled
-APIs](index.md#App_Engine_APIs_that_use_namespaces).  You set a current
-namespace up-front in [`web.xml`](../../java-gen2/config/webxml.md)
+APIs](index#App_Engine_APIs_that_use_namespaces).  You set a current
+namespace up-front in [`web.xml`](../../java-gen2/config/webxml)
 
 in `appengine_config.py` and the Datastore and memcache automatically use that
 namespace.
@@ -51,7 +51,7 @@ domain as the current namespace. {{g_suite_name}} lets you deploy your app to
 any domain that you own, so you can easily use this mechanism to configure
 different namespaces for different domains. Then, you can use those separate
 namespaces to segregate data across the domains. For more information, see
-[Mapping Custom Domains](../../../mapping-custom-domains.md).
+[Mapping Custom Domains](../../../mapping-custom-domains).
 
 The following code sample shows you how to set the current namespace to the
 {{g_suite_name}} domain that was used to map the URL. Notably, this string will
@@ -76,7 +76,7 @@ nsfilter)](https://github.com/GoogleCloudPlatform/java-docs-samples/blob/2e5996c
 
 For more general information on the `web.xml` file and mapping URL paths to
 servlets, refer to [The Deployment Descriptor:
-`web.xml`](../../java-gen2/config/webxml.md).
+`web.xml`](../../java-gen2/config/webxml).
 
 You can also set a new namespace for a temporary operation, resetting the
 original namespace once the operation is complete, using the `try`/`finally`
@@ -218,12 +218,12 @@ example below sets the namespace explicitly when you store a value in memcache:
 
 ### Using namespaces with the Task Queue
 
-By default, [push queues](../taskqueue/push/index.md) use the current namespace
+By default, [push queues](../taskqueue/push/index) use the current namespace
 as set in the namespace manager at the time the task was created. In most cases,
 you do not need to explicitly set a namespace in the task queue, and doing so
 could introduce unexpected bugs.
 
-Warning: Tasks in [pull queues](../taskqueue/index.md) do not provide any
+Warning: Tasks in [pull queues](../taskqueue/index) do not provide any
 namespace functionality. If you use namespaces with pull queues, you need to
 ensure that namespaces are saved in the payload and restored as needed by the
 application.

@@ -39,7 +39,7 @@ types](#Properties_and_value_types).
 Each entity in Datastore has a *key* that uniquely identifies it. The key
 consists of the following components:
 
--   The *namespace* of the entity, which allows for [multitenancy](../multitenancy/index.md)
+-   The *namespace* of the entity, which allows for [multitenancy](../multitenancy/index)
 -   The [*kind*](#Kinds_and_identifiers) of the entity, which categorizes it for the purpose of Datastore queries
 -   An [*identifier*](#Kinds_and_identifiers) for the individual entity, which can be either
     -   a *key name* string
@@ -155,7 +155,7 @@ argument:
 ### Assigning identifiers
 
 Datastore can be configured to generate auto IDs using [two different auto id
-policies](../../reference/app-yaml.md#auto_policy_id):
+policies](../../reference/app-yaml#auto_policy_id):
 
 -   The `default` policy generates a random sequence of unused IDs that are
     approximately uniformly distributed. Each ID can be up to 16 decimal digits
@@ -246,7 +246,7 @@ as its parent:
 ## Transactions and entity groups
 
 Every attempt to create, update, or delete an entity takes place in the context
-of a [*transaction*](transactions.md). A single transaction can include any
+of a [*transaction*](transactions). A single transaction can include any
 number of such operations. To maintain the consistency of the data, the
 transaction ensures that all of the operations it contains are applied to
 Datastore as a unit or, if any of the operations fails, that none of them are
@@ -287,7 +287,7 @@ use strong consistency (an ancestor query, or a `get` of a single entity) when
 viewing or editing a single set of highly related data. In such applications, it
 is usually a good approach to use a separate entity group for each set of highly
 related data. For more information, see [Structuring for Strong
-Consistency](structuring-for-strong-consistency.md).
+Consistency](structuring-for-strong-consistency).
 
 Note: Avoid storing sensitive information in the entity group key. Entity group
 keys may be retained after the entity group is deleted in order to provide fast
@@ -437,7 +437,7 @@ two value types:
 Note: The long byte string type is named
 [`Blob`](https://javadoc.io/doc/com.google.appengine/appengine-api-1.0-sdk/latest/com/google/appengine/api/datastore/Blob.html)
 in the Datastore API. This type is unrelated to blobs as used in the [Blobstore
-API](../blobstore.md).
+API](../blobstore).
 
 <a name="Value_type_ordering"></a>
 
@@ -533,7 +533,7 @@ sent to Datastore with every call to `put()`.
 Note: The Datastore API does not distinguish between creating a new entity and
 updating an existing one. If the object's key represents an entity that already
 exists, the put() method overwrites the existing entity. You can use a
-[transaction](../../../transactions.md) to test whether an entity with a given
+[transaction](../../../transactions) to test whether an entity with a given
 key exists before creating one.
 
 ### Deleting an entity
@@ -611,7 +611,7 @@ side.
 
 Note: A batch `put()` or `delete()` call may succeed for some entities but not
 others. If it is important that the call succeed completely or fail completely,
-use a [transaction](../../../transactions.md) with all affected entities in the
+use a [transaction](../../../transactions) with all affected entities in the
 same entity group. Attempting a batch operation inside a transaction with
 entities or keys belonging to multiple entity groups will result in an
 `IllegalArgumentException`.

@@ -23,7 +23,7 @@ we recommend that you use an SMTP-based email service, such as
 
 Note: To improve email security and ensure reliable, high-volume email delivery,
 we recommend that you [migrate from the legacy Mail API to an SMTP-based email
-service](../../../mail-to-smtp.md), such as SendGrid, Mailgun, or Mailjet.
+service](../../../mail-to-smtp), such as SendGrid, Mailgun, or Mailjet.
 
 Note: To improve email security and ensure reliable, high-volume email delivery,
 we recommend that you [migrate from the legacy Mail API to an SMTP-based email
@@ -101,7 +101,7 @@ notification about whether delivery succeeded or failed.
 By default, email bounce notifications are not enabled. In order to receive
 email bounce notifications, you need to configure your application.
 
-For more details, see [Receiving Bounce Notification](bounce.md).
+For more details, see [Receiving Bounce Notification](bounce).
 
 ## Mail and the development server
 
@@ -136,7 +136,7 @@ Google Workspace Help Center. Note that it can take up to 48 hours before DKIM
 authentication is active for your Google Workspace domain.
 
 You must also ensure that your application is [using a custom
-domain](../../../mapping-custom-domains.md) and is the same as your Google
+domain](../../../mapping-custom-domains) and is the same as your Google
 Workspace domain. Also note that Google Workspace domains with subdomains such
 as `subdomain.example.com` are not permitted.
 
@@ -155,7 +155,7 @@ in the Google Cloud console.
 Each Mail service request counts toward the **Mail API Calls** quota. There are
 also quotas for the number of messages you can send, the number of Admin
 messages you can send, and the amount of data and attachments you can send. For
-more details, see [Mail quotas](../../quotas.md#Mail).
+more details, see [Mail quotas](../../quotas#Mail).
 
 Note: Data sent in the body of an email message or as an attachment also counts
 towards the **Outgoing Bandwidth (billable) quota**.
@@ -178,9 +178,9 @@ senders                          | 50
 
 ## What's next
 
-* Read the [bulk mail guidelines](bulk-mail.md).
-* Learn how to use the Mail API to [send mail](sending-mail-with-mail-api.md)
-and [receive mail](receiving-mail-with-mail-api.md).
+* Read the [bulk mail guidelines](bulk-mail).
+* Learn how to use the Mail API to [send mail](sending-mail-with-mail-api)
+and [receive mail](receiving-mail-with-mail-api).
 * Refer to the
 [`mail` package
 reference](https://cloud.google.com/appengine/docs/standard/go/reference/services/bundled/latest/mail)

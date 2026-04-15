@@ -119,7 +119,7 @@ Note: The predefined roles are enforced in the [Google Cloud
 console](iam-admin/iam), the [Admin
 API](https://cloud.google.com/appengine/docs/admin-api/access-control), and
 other tooling that requires access, including the [deployment
-commands](../testing-and-deploying-your-app.md#deploying_your_application).
+commands](../testing-and-deploying-your-app#deploying_your_application).
 
 For details about the specific IAM permissions that are granted by each role,
 see the
@@ -139,7 +139,7 @@ role](https://cloud.google.com/iam/docs/service-account-permissions#user-role)
 enables the account to impersonate the default App Engine service account during
 the deployment process. * If the account uses `gcloud` commands or other App
 Engine
-[tooling](../testing-and-deploying-your-app.md#deploying_your_application) to
+[tooling](../testing-and-deploying-your-app#deploying_your_application) to
 deploy, add these roles as well:
 
 * Storage Object Admin (`roles/storage.objectAdmin`) * Cloud Build Editor
@@ -156,7 +156,7 @@ privileges. We recommend using the App Engine Deployer role for accounts that
 are responsible only for deploying new versions.
 
 For details about how to grant the required permissions, see [Creating a user
-account](../access-control.md#user_account).
+account](../access-control#user_account).
 
 ### Separation of deployment and traffic routing duties
 

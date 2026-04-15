@@ -136,12 +136,12 @@ in which your App Engine app is located</a>.
 You will use this information when you [create a Redis client](#redis_client) in
 your code.
 
-1.  [Connect your App Engine to a VPC network](../connecting-vpc.md).
+1.  [Connect your App Engine to a VPC network](../connecting-vpc).
     Your app can only communicate with Memorystore through a VPC connector.
 
 Be sure to add the VPC connection information to your `app.yaml` file as
 described in [Configuring your app use the
-connector](../connecting-vpc.md#configuring).
+connector](../connecting-vpc#configuring).
 
 ## Installing dependencies
 
@@ -174,7 +174,7 @@ We recommend you define these variables in your app's `app.yaml` file instead of
 defining them directly in your code. This makes it easier to run your app in
 different environments, such as a local environment and App Engine. Learn more
 about environment variables in the [`app.yaml` reference
-page](reference/app-yaml.md).
+page](reference/app-yaml).
 
 *   **Java:**
 
@@ -257,15 +257,15 @@ documentation](http://redis.io/topics/quickstart). Note that it currently isn't
 possible to run Redis locally on Windows.
 
 For more information about testing your apps, see [Testing and deploying your
-application](../testing-and-deploying-your-app.md).
+application](../testing-and-deploying-your-app).
 
 ## Deploying your app
 
 Once your app is running in the local development server without errors:
 
-1. [Test the app on App Engine](../testing-and-deploying-your-app.md#testing-on-app-engine).
+1. [Test the app on App Engine](../testing-and-deploying-your-app#testing-on-app-engine).
 
 1.  If the app runs without errors,
-    [use traffic splitting](../splitting-traffic.md) to slowly
+    [use traffic splitting](../splitting-traffic) to slowly
     ramp up traffic for your updated app. Monitor the app closely for any
     database issues before routing more traffic to the updated app.

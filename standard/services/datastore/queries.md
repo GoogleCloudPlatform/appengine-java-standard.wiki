@@ -18,12 +18,12 @@
 
 Not applicable to this runtime.
 
-A Datastore *query* retrieves [*entities*](entities.md) from Datastore that meet
+A Datastore *query* retrieves [*entities*](entities) from Datastore that meet
 a specified set of conditions.
 
 A typical query includes the following:
 
-*  An [*entity kind*](entities.md#Kinds_and_identifiers)
+*  An [*entity kind*](entities#Kinds_and_identifiers)
 to which the query applies
 *  Optional [*filters*](#filters) based on the entities' property values, keys, and ancestors
 *  Optional [*sort orders*](#sort_orders) to sequence the results
@@ -330,7 +330,7 @@ inequality filters must be ordered before the other properties.
 ## Indexes
 
 Every Datastore query computes its results using one or more
-[*indexes*](indexes.md), which contain entity keys in a sequence specified by
+[*indexes*](indexes), which contain entity keys in a sequence specified by
 the index's properties and, optionally, the entity's ancestors. The indexes are
 updated incrementally to reflect any changes the application makes to its
 entities, so that the correct results of all queries are available with no
@@ -338,7 +338,7 @@ further computation needed.
 
 App Engine predefines a simple index on each property of an entity. An App
 Engine application can define further custom indexes in an [*index configuration
-file*](../../../configuring-datastore-indexes-with-index-yaml.md) named
+file*](../../../configuring-datastore-indexes-with-index-yaml) named
 `datastore-indexes.xml`, which is generated in your application's
 `/war/WEB-INF/appengine-generated` directory `index.yaml`. The development
 server automatically adds suggestions to this file as it encounters queries that
@@ -383,17 +383,17 @@ against the underlying Datastore.
 
 Note: The properties being filtered on must have a corresponding predefined
 index which can be defined in your [index configuration
-file](../../../configuring-datastore-indexes-with-index-yaml.md)
+file](../../../configuring-datastore-indexes-with-index-yaml)
 (`datastore-indexes.xml``index.yaml`).
 
 ## What's next?
 
 * [Learn how to specify what a query returns and further control query
-results](retrieving-query-results.md). * Learn the [common
-restrictions](queries-restrictions.md) for queries on Datastore. * Learn about
-[query cursors](query-cursors.md), which allow an application to retrieve a
+results](retrieving-query-results). * Learn the [common
+restrictions](queries-restrictions) for queries on Datastore. * Learn about
+[query cursors](query-cursors), which allow an application to retrieve a
 query's results in convenient batches. * [Understand data
-consistency](data-consistency.md) and how data consistency works with different
+consistency](data-consistency) and how data consistency works with different
 types of queries on Datastore.
 
 We recommend using the

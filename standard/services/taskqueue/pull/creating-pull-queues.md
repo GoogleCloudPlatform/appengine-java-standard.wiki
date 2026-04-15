@@ -25,8 +25,8 @@ you can add tasks to it. The page also describes how to pause or delete a queue.
 
 You can define pull queues using the `queue.yaml` file for your application. The
 process is the same as [creating named push
-queues](../push/creating-push-queues.md), with a specialized directive, [`mode:
-pull`](../../../reference/queueref.md#mode), added to the file.
+queues](../push/creating-push-queues), with a specialized directive, [`mode:
+pull`](../../../reference/queueref#mode), added to the file.
 
     queue:
     - name: my-queue-name
@@ -97,4 +97,4 @@ App Engine staging environment.
 
 ## What's next
 
-Learn how to [create tasks](creating-tasks.md).
+Learn how to [create tasks](creating-tasks).

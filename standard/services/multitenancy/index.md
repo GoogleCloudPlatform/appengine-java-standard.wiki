@@ -59,7 +59,7 @@ content wrapped within a more efficient application.
 
 Using the Namespaces API, you can easily partition data across tenants simply by
 specifying a unique namespace string for each tenant. You simply [set the
-namespace](multitenancy.md#Setting_the_current_namespace) for each tenant
+namespace](multitenancy#Setting_the_current_namespace) for each tenant
 globally using the namespace manager (as opposed to setting it explicitly for a
 specific request). The [namespace-enabled
 APIs](#App_Engine_APIs_that_use_namespaces) always use this current namespace by
@@ -68,22 +68,22 @@ default.
 The Namespaces API is integrated with {{g_suite_name}}, allowing you to use your
 {{g_suite_name}} domain as the current namespace. Because {{g_suite_name}} lets
 you deploy your app to any domain that you own, you can easily [set unique
-namespaces](multitenancy.md#Setting_the_current_namespace) for all domains
+namespaces](multitenancy#Setting_the_current_namespace) for all domains
 linked to your {{g_suite_name}} account.
 
 When designing multitenant applications, you need to prevent data from leaking
 across namespaces. For more information, please see [Avoiding Data
-Leaks](multitenancy.md#Avoiding_data_leaks).
+Leaks](multitenancy#Avoiding_data_leaks).
 
 ## App Engine APIs that use namespaces
 
 App Engine currently supports namespaces in second-generation runtimes for the
 following APIs:
 
-- [Datastore](multitenancy.md#Using_namespaces_with_the_Datastore)
-- [Memcache](multitenancy.md#Using_namespaces_with_the_Memcache)
-- [Task Queue](multitenancy.md#Using_namespaces_with_the_Task_Queue)
-- [Search](multitenancy.md#Using_namespaces_with_Search)
+- [Datastore](multitenancy#Using_namespaces_with_the_Datastore)
+- [Memcache](multitenancy#Using_namespaces_with_the_Memcache)
+- [Task Queue](multitenancy#Using_namespaces_with_the_Task_Queue)
+- [Search](multitenancy#Using_namespaces_with_Search)
 
 ## Other uses for the Namespace API
 

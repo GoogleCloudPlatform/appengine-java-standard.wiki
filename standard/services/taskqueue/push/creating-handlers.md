@@ -49,7 +49,7 @@ When you write your handler, follow these guidelines:
     *other* than `2xx` or `503`.
 
 +   Push tasks have a fixed [completion
-    deadline](index.md#the_task_deadline)
+    deadline](index#the_task_deadline)
     that depends on the scaling type of the service that's running them.
     Automatic scaling services must finish before 10 minutes have elapsed.
     Manual and basic scaling services can run up to 24 hours. If your handler
@@ -127,31 +127,31 @@ In addition, requests from Task Queue can contain the following headers:
 If a task performs sensitive operations (such as modifying data), you might want
 to secure the handler URL to prevent a malicious external user from calling it
 directly. You can prevent users from accessing task URLs by restricting access
-to [App Engine administrators](../../../../access-control.md). Task requests
+to [App Engine administrators](../../../../access-control). Task requests
 themselves are issued by App Engine and can always target a restricted URL.
 
 You can read about restricting URLs at [Security and
-Authentication](../../../java-gen2/config/webxml.md#security-auth). An example
+Authentication](../../../java-gen2/config/webxml#security-auth). An example
 you would use in `web.xml` to restrict everything starting with `/tasks/` to
 admin-only is:
 
 For more on the format of `web.xml`, see the documentation for the [the
-deployment descriptor](../../../java-gen2/config/webxml.md).
+deployment descriptor](../../../java-gen2/config/webxml).
 
 You can restrict a URL by adding the [`login:
-admin`](../../../reference/app-yaml.md#handlers-login) element to the handler
+admin`](../../../reference/app-yaml#handlers-login) element to the handler
 configuration in your `app.yaml` file.
 
 For example:
 
 You can restrict a URL by adding the [`login:
-admin`](../../../reference/app-yaml.md#handlers-login) element to the handler
+admin`](../../../reference/app-yaml#handlers-login) element to the handler
 configuration in your `app.yaml` file.
 
 For example:
 
 You can restrict a URL by adding the [`login:
-admin`](../../../reference/app-yaml.md#handlers-login) element to the handler
+admin`](../../../reference/app-yaml#handlers-login) element to the handler
 configuration in your `app.yaml` file.
 
 For example:
@@ -175,4 +175,4 @@ headers](#reading_request_headers).
 
 ## What's next
 
-- Learn how to [delete tasks](deleting-tasks-and-queues.md).
+- Learn how to [delete tasks](deleting-tasks-and-queues).

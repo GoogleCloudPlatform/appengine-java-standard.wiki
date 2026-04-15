@@ -18,7 +18,7 @@
 
 The Blobstore API is not supported for this runtime.
 
-Note: You should consider using [Cloud Storage](../../using-cloud-storage.md)
+Note: You should consider using [Cloud Storage](../../using-cloud-storage)
 rather than Blobstore for storing blob data.
 
 The Blobstore API allows your application to serve data objects, called *blobs,*
@@ -297,7 +297,7 @@ documentation](https://cloud.google.com/appengine/docs/standard/python3/referenc
 
 You can use the Blobstore API to store blobs in Cloud Storage instead of storing
 them in Blobstore. You need to set up a bucket as described in the [Cloud
-Storage](../../using-cloud-storage.md) documentation and specify the bucket and
+Storage](../../using-cloud-storage) documentation and specify the bucket and
 filename in the `BlobstoreService`
 [createUploadUrl](https://javadoc.io/doc/com.google.appengine/appengine-api-1.0-sdk/latest/com/google/appengine/api/blobstore/BlobstoreService.html#com_google_appengine_api_blobstore_BlobstoreService_createUploadUrl_java_lang_String_),
 specify the bucket name in the `UploadOptions` parameter.

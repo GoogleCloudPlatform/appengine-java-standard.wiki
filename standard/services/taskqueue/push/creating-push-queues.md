@@ -56,7 +56,7 @@ queue with the same name.
 
 There are many other parameters that can be added to the configuration file to
 customize the behavior of a push queue. For more information, see the [queue
-configuration file reference](../../../reference/queueref.md).
+configuration file reference](../../../reference/queueref).
 
 Note: If you are using a service account to manage authentication for deploying
 your queue configuration file, it needs to have the `serviceusage.services.list`
@@ -70,9 +70,9 @@ permission.
 
 You can control the rate at which tasks are processed in each of your queues by
 defining other directives, such as
-[`rate`](../../../reference/queueref.md#rate),
-[`bucket_size`](../../../reference/queueref.md#bucket_size), and
-[`max_concurrent_requests`](../../../reference/queueref.md#max_concurrent_requests).
+[`rate`](../../../reference/queueref#rate),
+[`bucket_size`](../../../reference/queueref#bucket_size), and
+[`max_concurrent_requests`](../../../reference/queueref#max_concurrent_requests).
 
 The task queue uses [token buckets](https://wikipedia.org/wiki/Token_bucket) to
 control the rate of task execution. Each named queue has a token bucket that
@@ -107,7 +107,7 @@ application's needs and available resources:
 You can use your queue configuration file to define the total amount of storage
 that task data can consume over all queues. To define the total storage limit,
 include an element named
-[`total_storage_limit`](../../../reference/queueref.md#total_storage_limit) at
+[`total_storage_limit`](../../../reference/queueref#total_storage_limit) at
 the top level:
 
 ```
@@ -178,4 +178,4 @@ the **Queue Details** page, which shows all of the tasks in the selected queue.
 
 ## What's next
 
-Learn about [creating tasks](creating-push-tasks.md).
+Learn about [creating tasks](creating-push-tasks).

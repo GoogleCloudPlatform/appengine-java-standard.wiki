@@ -23,8 +23,8 @@ processed the worker must delete them.
 
 ## Before you begin
 
-* Create a [pull queue](creating-pull-queues.md).
-* [Create tasks](creating-tasks.md)
+* Create a [pull queue](creating-pull-queues).
+* [Create tasks](creating-tasks)
 and add them to the pull queue.
 
 ## Important context

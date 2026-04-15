@@ -23,7 +23,7 @@ in your distribution list actually want to receive the email. If recipients
 manually mark your email as spam, then that acts as a strong signal to Gmail to
 mark future emails from you as spam.
 
-For more information on sending mail, see the [Mail API Overview](index.md).
+For more information on sending mail, see the [Mail API Overview](index).
 
 ## Authentication and identification
 
@@ -147,13 +147,13 @@ number of seconds in a day. Do not send bulk email at a rate higher than 50
 times the maximum daily rate.
 
 For more information on other quotas around sending mail, see [Quotas and
-limits](index.md#quotas_and_limits).
+limits](index#quotas_and_limits).
 
 ## What's next
 
-* Read the [Mail API Overview](index.md).
-* Learn how to use the Mail API to [send mail](sending-mail-with-mail-api.md)
-and [receive mail](receiving-mail-with-mail-api.md).
+* Read the [Mail API Overview](index).
+* Learn how to use the Mail API to [send mail](sending-mail-with-mail-api)
+and [receive mail](receiving-mail-with-mail-api).
 
 * Learn more about the migration considerations for the Mail API in the [Accessing legacy bundled services for PHP](https://cloud.google.com/appengine/docs/standard/php-gen2/services/access#mail) guide.
 

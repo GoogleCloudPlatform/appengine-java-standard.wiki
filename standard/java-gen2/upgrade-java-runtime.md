@@ -17,32 +17,32 @@
 # Upgrade an existing application
 
 Upgrade your applications to the [latest supported runtime
-version](../lifecycle/support-schedule.md#java) to continue receiving security
+version](../lifecycle/support-schedule#java) to continue receiving security
 updates and be eligible for technical support.
 
 The process of upgrading an existing application depends on the runtime version
 that your application uses:
 
 *   **Java 8**: Migrate your application to the [latest supported Java
-    version](../lifecycle/support-schedule.md#java). Java 8
+    version](../lifecycle/support-schedule#java). Java 8
     has reached [end of
-    support](../lifecycle/runtime-lifecycle.md#end_of_support)
+    support](../lifecycle/runtime-lifecycle#end_of_support)
     on January 31, 2024 and will be deprecated on January 31, 2026. After
     deprecation, you won't be able to deploy Java 8 applications, even if your
     organization previously used an organization policy to re-enable deployments
     of legacy runtimes. Your existing Java 8 applications will continue to run
     and receive traffic [after their deprecation
-    date](../lifecycle/support-schedule.md#java).
+    date](../lifecycle/support-schedule#java).
 
 * **Java 11**: Upgrade your application to the [latest supported Java
-    version](../lifecycle/support-schedule.md#java). Java 11
+    version](../lifecycle/support-schedule#java). Java 11
     has reached [end of
-    support](../lifecycle/runtime-lifecycle.md#end_of_support)
+    support](../lifecycle/runtime-lifecycle#end_of_support)
     on October 31, 2024 and will be deprecated on October 31, 2025. After
     deprecation, you won't be able to deploy Java 11 applications. Your existing
     Java 11 applications will continue to run
     and receive traffic [after their deprecation
-    date](../lifecycle/support-schedule.md#java).
+    date](../lifecycle/support-schedule#java).
 
 * **Supported second-generation runtimes (Java 17 and Java 21)**:
 
@@ -59,7 +59,7 @@ Java 21. To upgrade to Java 25, do the following:
     For example, to use the latest Java version, Java 25,
     specify `25`.
     For more information, see the
-    [Java runtime overview](runtime.md).
+    [Java runtime overview](runtime).
 
 * If you use legacy bundled services, upgrade your applications to run
     on either:
@@ -97,7 +97,7 @@ Features](https://github.com/GoogleCloudPlatform/appengine-java-standard?tab=rea
 
 | Enterprise Edition (EE) | Java version | Servlet | Compatibility |
 | ----------------------- | ------------- | ------------ | ------- | ------------- |
-| EE7 | 11 | 2.5 or 3.1 | There is no community support for EE7. Java 11 has reached [end of support](../lifecycle/runtime-lifecycle.md#end_of_support). We recommend that you upgrade your app to use the [latest version of Java](../lifecycle/support-schedule.md#java).|
+| EE7 | 11 | 2.5 or 3.1 | There is no community support for EE7. Java 11 has reached [end of support](../lifecycle/runtime-lifecycle#end_of_support). We recommend that you upgrade your app to use the [latest version of Java](../lifecycle/support-schedule#java).|
 | EE7 | 17 | 2.5 or later |There is no community support for EE7.  We recommend that you upgrade your app to use EE 8 and later versions.|
 | EE 8 | 17/21/25 | 2.5 and later |Java EE 8 is backward compatible with Java EE6 and later. For more information, see [Upgrade Java on a compatible Enterprise Edition (EE) version](#upgrade-java).|
 | EE 10 | 17/21 | 6.0 (default, recommended). Java 21 is configured to run EE 10 by default.|To use Java EE 10, update your application servlets and dependencies to include the `Jakarta` namespace. For more information, see [Upgrade Java on a compatible Enterprise Edition (EE) version](#upgrade-java). You can't use Java 25 on EE10.|
@@ -144,7 +144,7 @@ dependencies in your Maven and Gradle files to include the `Jakarta` namespace:
     1. Update your remaining application third-party dependencies to newer Java artifacts,
       depending on the `Jakarta` namespace.
 
-    1. Add the following system property in your [`appengine-web.xml`](config/appref-xml.md#system_properties) file:
+    1. Add the following system property in your [`appengine-web.xml`](config/appref-xml#system_properties) file:
 
       ```xml
       <?xml version="1.0" encoding="utf-8"?>
@@ -160,7 +160,7 @@ dependencies in your Maven and Gradle files to include the `Jakarta` namespace:
     1. Optional: Java 25 includes support for virtual threads. To enable
       virtual threads, add the
       `appengine.use.virtualthreads` property within the `system-properties` tag
-      in your [`appengine-web.xml`](config/appref-xml.md#system_properties)
+      in your [`appengine-web.xml`](config/appref-xml#system_properties)
       file.
 
 * { Java 21 (EE 10) }
@@ -197,7 +197,7 @@ dependencies in your Maven and Gradle files to include the `Jakarta` namespace:
     1. Update your remaining application third-party dependencies to newer Java artifacts,
       depending on the `Jakarta` namespace.
 
-    1. Add the following system property in your [`appengine-web.xml`](config/appref-xml.md#system_properties) file:
+    1. Add the following system property in your [`appengine-web.xml`](config/appref-xml#system_properties) file:
 
       ```xml
       <?xml version="1.0" encoding="utf-8"?>
@@ -213,7 +213,7 @@ dependencies in your Maven and Gradle files to include the `Jakarta` namespace:
     1. Optional: Java 21 includes support for virtual threads. To enable
       virtual threads, you add the
       `appengine.use.virtualthreads` property within the `system-properties` tag
-      in your [`appengine-web.xml`](config/appref-xml.md#system_properties)
+      in your [`appengine-web.xml`](config/appref-xml#system_properties)
       file.
 
 * { Java 17 and later (EE 8) }
@@ -224,7 +224,7 @@ dependencies in your Maven and Gradle files to include the `Jakarta` namespace:
 
     To run your applications on Java EE 8, declare a new
     `system-properties` tag in your
-    [`appengine-web.xml`](config/appref-xml.md#system_properties)
+    [`appengine-web.xml`](config/appref-xml#system_properties)
     file with the non-default `app.engine.use.EE8` configuration:
 
       ```xml

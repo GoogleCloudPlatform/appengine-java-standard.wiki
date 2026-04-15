@@ -191,11 +191,11 @@ Engine](https://cloud.google.com/artifact-registry/docs/integrate-app-engine#per
 
     In your
 
-      [`app.yaml`](reference/app-yaml.md)
+      [`app.yaml`](reference/app-yaml)
 
     file, specify your service account by adding the
 
-      [`service_account`](reference/app-yaml.md#service-account)
+      [`service_account`](reference/app-yaml#service-account)
 
     element:
 
@@ -212,8 +212,8 @@ Engine](https://cloud.google.com/artifact-registry/docs/integrate-app-engine#per
 
     If you use the Java runtimes and include the App Engine legacy bundled services,
     specify your service account by adding the
-    [`<service-account>`](java-gen2/config/appref-xml.md#service-account)
-    element in your [`appengine-web.xml`](java-gen2/config/appref-xml.md)
+    [`<service-account>`](java-gen2/config/appref-xml#service-account)
+    element in your [`appengine-web.xml`](java-gen2/config/appref-xml)
     file:
 
     ```none

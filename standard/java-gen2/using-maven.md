@@ -23,7 +23,7 @@ to App Engine. The plugin does not support Enterprise Application Archive (EAR)
 projects.
 
 Note: For information about other ways to build and deploy your app, see
-[Testing and deploying your app](../../testing-and-deploying-your-app.md).
+[Testing and deploying your app](../../testing-and-deploying-your-app).
 
 ## Before you start
 
@@ -47,7 +47,7 @@ the following command:
     `apt-get install` to install Maven 3.9.1 or newer.
 
 1. If you haven't already done so, follow the steps
-[here](../setting-up-environment.md) to download the gcloud CLI, create your
+[here](../setting-up-environment) to download the gcloud CLI, create your
 Google Cloud project, and initialize your App Engine app.
 
 1. Install the gcloud CLI `app-engine-java` component:
@@ -85,7 +85,7 @@ in the command you run.
 
 The `package` goal builds and packages your app, and the
 
-[`appengine:deploy` goal](maven-reference.md#appenginedeploy)
+[`appengine:deploy` goal](maven-reference#appenginedeploy)
 
 does the following:
 
@@ -112,7 +112,7 @@ such as `cron.yaml`, `dispatch.yaml`, and `index.yaml`.
 
 For more information, see the `appengine:deploy`
 
-[reference](maven-reference.md#appenginedeploy) .
+[reference](maven-reference#appenginedeploy) .
 
 ## What's next
 
@@ -121,4 +121,4 @@ For more information, see the `appengine:deploy`
 [GitHub](https://github.com/GoogleCloudPlatform/app-maven-plugin).
 - Learn how to specify parameters for tasks by referring to
 
-[App Engine Maven Goals and Parameters](maven-reference.md#appenginedeploy).
+[App Engine Maven Goals and Parameters](maven-reference#appenginedeploy).

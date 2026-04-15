@@ -24,7 +24,7 @@ with an automatically preconfigured push queue named `default`. Although you do
 not create the `default` queue yourself, you can add other queues or change the
 configuration of the `default` queue using the `queue.yaml` file.
 
-To configure [push queues](../services/taskqueue/push/index.md) you can use
+To configure [push queues](../services/taskqueue/push/index) you can use
 either `queue.yaml` or [Queue
 Management](https://cloud.google.com/tasks/docs/queue-yaml) methods from Cloud
 Tasks, but [not both](https://cloud.google.com/tasks/docs/queue-yaml#pitfalls)
@@ -34,7 +34,7 @@ methods can produce unexpected results and is not recommended.
 For Java apps, the `queue.yaml` file is stored anywhere in the source code
 directory.
 
-To configure [pull queues](../services/taskqueue/pull/index.md) you must use the
+To configure [pull queues](../services/taskqueue/pull/index) you must use the
 `queue.yaml` file. Cloud Tasks does not support pull queues.
 
 Caution: When uploading a `queue.yaml` file via the gcloud CLI below version

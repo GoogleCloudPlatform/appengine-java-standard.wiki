@@ -37,7 +37,7 @@ sent to the sender address for the email message.
 ## Before you begin
 
 Register your sender emails as authorized senders. For more information, see
-[who can send email](index.md#who_can_send_mail).
+[who can send email](index#who_can_send_mail).
 
 ## Sending email messages
 
@@ -233,7 +233,7 @@ calling the `send()` method again.
 
 ## Sending bulk mail
 
-See the [Bulk mail guidelines](bulk-mail.md) for considerations around sending
+See the [Bulk mail guidelines](bulk-mail) for considerations around sending
 bulk email.
 
 Learn more about the migration considerations for Mail API in the [Mail

@@ -25,4 +25,4 @@ variables.
 ## All configuration elements
 
 For a complete list of all the supported elements in this configuration file,
-see the [`app.yaml` reference](../reference/app-yaml.md).
+see the [`app.yaml` reference](../reference/app-yaml).

@@ -64,20 +64,20 @@ that runs in the App Engine standard environment.
 
 The workflow is as follows:
 
-1. You [create a pull queue](creating-pull-queues.md), using `
+1. You [create a pull queue](creating-pull-queues), using `
 queue.xml
 
 queue.yaml `.
-1. You [create tasks](creating-tasks.md) and add them to the queue.
-1. The worker you have created [leases the task](leasing-pull-tasks.md), using [TaskQueue](https://javadoc.io/doc/com.google.appengine/appengine-api-1.0-sdk/latest/com/google/appengine/api/taskqueue.html).
+1. You [create tasks](creating-tasks) and add them to the queue.
+1. The worker you have created [leases the task](leasing-pull-tasks), using [TaskQueue](https://javadoc.io/doc/com.google.appengine/appengine-api-1.0-sdk/latest/com/google/appengine/api/taskqueue.html).
 [TaskQueue](https://cloud.google.com/appengine/docs/standard/go/reference/services/bundled/latest/taskqueue).
 [TaskQueue](https://cloud.google.com/appengine/docs/standard/go/reference/services/bundled/latest/taskqueue).
 1. App Engine sends task data to the worker in the lease response.
 1. The worker processes the task.  If the task fails to execute before the lease
 expires, the worker can modify the lease duration. If the lease expires, the
 task will be available to be leased to another worker.
-1. After a task is processed successfully, the [worker deletes it](leasing-pull-tasks.md#deleting-tasks).
+1. After a task is processed successfully, the [worker deletes it](leasing-pull-tasks#deleting-tasks).
 
 ## What's next
 
-- Learn how to [create pull queues](creating-pull-queues.md).
+- Learn how to [create pull queues](creating-pull-queues).

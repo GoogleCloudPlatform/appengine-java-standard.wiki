@@ -25,7 +25,7 @@ your app has its own `app.yaml` file, which acts as a descriptor for its
 deployment. You must first create the `app.yaml` file for the `default` service
 before you can create and deploy `app.yaml` files for additional services within
 your app. To learn more about structuring multiple services in your app, see
-[Structuring Web Services in App Engine](../../configuration-files.md).
+[Structuring Web Services in App Engine](../../configuration-files).
 
 ## Syntax
 
@@ -1326,7 +1326,7 @@ The elements in following table configure how your application scales. If no
 scaling type is specified, then automatic scaling is set by default.
 
 To learn more about how App Engine apps scale, see [Scaling
-types](../../how-instances-are-managed.md#scaling_types).
+types](../../how-instances-are-managed#scaling_types).
 
 <table>
 <col style="width:20%"> <col style="width:80%"> <thead>

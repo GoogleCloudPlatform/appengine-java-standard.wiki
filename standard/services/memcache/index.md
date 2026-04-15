@@ -25,7 +25,7 @@ performance scalable web applications often use a distributed in-memory data
 cache in front of or in place of robust persistent storage for some tasks.  App
 Engine includes a memory cache service for this purpose. To learn how to
 configure, monitor, and use the memcache service, read [Using
-Memcache](using.md).
+Memcache](using).
 
 Note: The cache is global and is shared across the application's frontend,
 backend, and all of its services and versions.
@@ -64,7 +64,7 @@ App Engine supports two levels of the memcache service:
     storage.
 
 Both memcache service levels use the same API. To configure the memcache service
-for your application, see [Using Memcache](using.md#configuring_memcache).
+for your application, see [Using Memcache](using#configuring_memcache).
 
 Note: Whether shared or dedicated, memcache is not durable storage. Keys can be
 evicted when the cache fills up, according to the cache's LRU policy. Changes in
@@ -154,7 +154,7 @@ hashed.
 - The "multi" batch operations can have any number of elements. The total size
 of the call and the total size of the data fetched must not exceed 32 megabytes.
 - A memcache key cannot contain a null byte.
-- Usage of the shared tier Memcache API is subject to limits defined by [Shared Centi Memcache Compute Units Per Region Per Minute](../../quotas.md#Memcache).
+- Usage of the shared tier Memcache API is subject to limits defined by [Shared Centi Memcache Compute Units Per Region Per Minute](../../quotas#Memcache).
 
 ## Recommendations and best practices
 
@@ -239,7 +239,7 @@ examples of the low-level Memcache API.
 The App Engine Java SDK supports the JCache API. JCache provides a map-like
 interface to cached data. You store and retrieve values in the cache using keys.
 Keys and values can be of any Serializable type or class. For more details, see
-[Using Memcache](../../../using.md#using_jcache).
+[Using Memcache](../../../using#using_jcache).
 
 #### JCache features not supported
 
@@ -417,7 +417,7 @@ writes](using#handling_concurrent_writes).
 
 ## What's next
 
-+ Learn how to configure, monitor, and use memcache in [Using Memcache](using.md).
++ Learn how to configure, monitor, and use memcache in [Using Memcache](using).
 + Refer to the
 [Memcache API
 Reference](https://googlecloudplatform.github.io/appengine-php-sdk/2.1.0/Google/AppEngine/Api/Memcache.html).
@@ -425,4 +425,4 @@ Reference](https://googlecloudplatform.github.io/appengine-php-sdk/2.1.0/Google/
 [Memcache API
 Reference](https://cloud.google.com/appengine/docs/standard/go/reference/services/bundled/latest/memcache).
 
-[Memcache Examples](examples.md).
+[Memcache Examples](examples).

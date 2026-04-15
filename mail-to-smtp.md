@@ -20,7 +20,7 @@
 # Migrate from the App Engine Mail API to an SMTP-based service
 
 To improve email security and ensure reliable, high-volume email delivery,
-migrate from the [legacy Mail API](standard/services/mail/index.md) to a
+migrate from the [legacy Mail API](standard/services/mail/index) to a
 standard third-party email provider service that uses the Simple Mail Transfer
 Protocol (SMTP), such as [SendGrid](https://sendgrid.com/),
 [Mailgun](https://www.mailgun.com/), or [Mailjet](https://www.mailjet.com/).
@@ -28,7 +28,7 @@ Protocol (SMTP), such as [SendGrid](https://sendgrid.com/),
 This guide describes the process for migrating outbound email services from the
 Mail API to an SMTP-based email service. You can apply these instructions to
 migrate to any SMTP-based third-party email provider, or use another [supported
-runtime](standard/lifecycle/support-schedule.md). This guide doesn't provide
+runtime](standard/lifecycle/support-schedule). This guide doesn't provide
 steps for migrating inbound messaging that uses a third-party alternative.
 
 The SMTP standard offers the following benefits over the legacy App Engine Mail
@@ -162,7 +162,7 @@ include your SMTP sender configurations:
 
 Replace the following:
 
-* *RUNTIME*: a [supported](standard/lifecycle/support-schedule.md#java)
+* *RUNTIME*: a [supported](standard/lifecycle/support-schedule#java)
 Java runtime version. * *SMTP_HOST*: the SMTP host address. For
 example, `smtp.sendgrid.net` or `example.mailjet.com`. * *SMTP_USER*:
 your account's SMTP login username. For example, `apiKey`. *
@@ -180,7 +180,7 @@ instead of placing it in the `appengine-web.xml` file.
 ## Test your application
 
 Migration is successful if you are able to [deploy your
-app](testing-and-deploying-your-app.md#deploying_your_application) without
+app](testing-and-deploying-your-app#deploying_your_application) without
 errors. To verify that your mail service is working, follow these steps:
 
 1.  Trigger the part of your application that sends an email.

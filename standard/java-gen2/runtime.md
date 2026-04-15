@@ -31,7 +31,7 @@ use the latest Java version, Java 25, specify `25`.
 
 For other supported Java versions, and the corresponding Ubuntu version for your
 Java version, see the [Runtime support
-schedule](../lifecycle/support-schedule.md#java).
+schedule](../lifecycle/support-schedule#java).
 
 ## Before you begin
 
@@ -41,13 +41,13 @@ or update your gcloud CLI to the current version:
         gcloud components update
 
 1. To deploy using Maven, you will need to add the
-    [App Engine Maven Plugin](using-maven.md)
+    [App Engine Maven Plugin](using-maven)
     to your `pom.xml` file:
 
     appengine_maven_plugin
 
     Other options for deploying include using the `gcloud app deploy` command or
-    the [App Engine Gradle plugin](using-gradle.md).
+    the [App Engine Gradle plugin](using-gradle).
 
 1. Follow the instructions for your application framework to configure the build
     of an executable `JAR` file.
@@ -85,7 +85,7 @@ console](logs/viewer?resource=gae_app).
 The standard environment Java runtime supports GraalVM native image executables.
 Once you have compiled your Java app into a GraalVM native image, you can use
 the `entrypoint` setting in your [`app.yaml`
-file](configuring-your-app-with-app-yaml.md) to point to the executable.
+file](configuring-your-app-with-app-yaml) to point to the executable.
 
 For example, an executable with the filename `myexecutable` could have the
 following`app.yaml` configuration file:
@@ -111,7 +111,7 @@ updated to version Java 21.0.5 at a later deployment of the managed platform,
 but it won't be automatically updated to Java 22.
 
 To learn how to upgrade your version of Java, see [Upgrade an existing
-application](upgrade-java-runtime.md).
+application](upgrade-java-runtime).
 
 ### The runtime's Open JDK environment
 
@@ -139,7 +139,7 @@ more details.
 ## Dependencies
 
 For more information on declaring and managing dependencies, see [Specifying
-dependencies](specifying-dependencies.md).
+dependencies](specifying-dependencies).
 
 ## Application startup
 
@@ -164,7 +164,7 @@ other dependent jars. These will upload with the application automatically.
 
 For your app to receive HTTP requests, your entrypoint should start a web server
 that listens on the port specified by the `PORT` environment variable. The value
-of the `PORT` [environment variable](runtime.md#environment_variables) is
+of the `PORT` [environment variable](runtime#environment_variables) is
 dynamically set by the App Engine serving environment. This value cannot be set
 in the `env_variables` section of the `app.yaml` file.
 
@@ -188,7 +188,7 @@ GitHub](https://github.com/GoogleCloudPlatform/java-docs-samples/blob/java25_sam
 
 For differences between Java 8 and the latest supported Java version, see
 [Migrate from Java 8 to the latest Java
-runtime](../../java-differences.md#key-differences).
+runtime](../../java-differences#key-differences).
 
 ## Environment variables
 
@@ -212,7 +212,7 @@ requests. `NODE_ENV` (Only available in the Node.js runtime)    | Set to
 `production` when your service is deployed.
 
 You can [define additional environment variables in your `app.yaml`
-file](../reference/app-yaml.md#environment_variables), but the above values
+file](../reference/app-yaml#environment_variables), but the above values
 cannot be overridden, except for `NODE_ENV`.
 
 ## HTTPS and forwarding proxies

@@ -33,12 +33,12 @@ Incoming email generates HTTP requests, which are passed to the appropriate
 scripts. The scripts that handle the incoming email must reside in your default
 service.
 
-For more information on the Mail service, see the [Mail API Overview](index.md).
+For more information on the Mail service, see the [Mail API Overview](index).
 
 ## Before you begin
 
 You must register your sender emails as authorized senders. For more
-information, see [who can send email](index.md#who_can_send_mail).
+information, see [who can send email](index#who_can_send_mail).
 
 ## Receiving mail
 
@@ -256,7 +256,7 @@ server console to simulate incoming email messages:
 1. In the development server, click **Inbound Mail** in the navigation.
 1. Fill out the form that appears, and click **Send Email**.
 
-    To get the development server running, see [the local development server](../../tools/using-local-server.md).
+    To get the development server running, see [the local development server](../../tools/using-local-server).
 
 Learn more about the migration considerations for Mail API in the [Mail
 handlers](https://cloud.google.com/appengine/docs/standard/python3/services/mail)

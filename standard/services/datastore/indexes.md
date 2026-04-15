@@ -148,7 +148,7 @@ By default, Datastore automatically predefines an index for each property of
 each entity kind. These predefined indexes are sufficient to perform many simple
 queries, such as equality-only queries and simple inequality queries. For all
 other queries, the application must define the indexes it needs in an [*index
-configuration file*](../../../configuring-datastore-indexes-with-index-yaml.md)
+configuration file*](../../../configuring-datastore-indexes-with-index-yaml)
 named `index.yaml`. If the application tries to perform a query that cannot be
 executed with the available indexes (either predefined or specified in the index
 configuration file), the query will fail with a
@@ -290,7 +290,7 @@ and embedded entities
 `[]byte` fields and those you have explicitly declared as
 [unindexed](#Unindexed_properties). The property may also be included in
 additional, custom indexes declared in your [`index.yaml` configuration
-file](../../../configuring-datastore-indexes-with-index-yaml.md). Provided that
+file](../../../configuring-datastore-indexes-with-index-yaml). Provided that
 an entity has no list properties, it will have at most one entry in each such
 custom index (for non-ancestor indexes) or one for each of the entity's
 ancestors (for ancestor indexes). Each of these index entries must be updated

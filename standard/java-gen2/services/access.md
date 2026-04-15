@@ -21,28 +21,28 @@ pre {white-space:pre-wrap;}
 # Access legacy bundled services for Java 11+
 
 This page describes how to install and use the bundled services with the latest
-supported [Java version](../../lifecycle/support-schedule.md#java) for the
+supported [Java version](../../lifecycle/support-schedule#java) for the
 standard environment. Your app can access the bundled services through the **App
 Engine API JAR**.
 
 ## Before you begin
 
-* Refer to the [list of legacy bundled services APIs](../../../overview.md)
+* Refer to the [list of legacy bundled services APIs](../../../overview)
 you can call in the latest supported Java version.
 
 * This page requires that your app is running a [supported]((/appengine/docs/standard/lifecycle/support-schedule#java)) Java version. To migrate
 your app from the first-generation to the second-generation runtime, see
-[Migrate from Java 8 to the latest Java runtime](../../../java-differences.md)
+[Migrate from Java 8 to the latest Java runtime](../../../java-differences)
 and the [migration considerations](#migration) section.
 
 * If you use legacy bundled services and want to upgrade to Java 25,
-see [Upgrade an existing application](../upgrade-java-runtime.md) to learn more
+see [Upgrade an existing application](../upgrade-java-runtime) to learn more
 about your configuration options.
 
 ## Install the App Engine API JAR
 
 To use legacy bundled services in your latest supported Java app, you must use
-an [`appengine-web.xml`](../config/appref-xml.md) file to configure your app
+an [`appengine-web.xml`](../config/appref-xml) file to configure your app
 (instead of an `app.yaml` file).
 
 The following example demonstrates how to add configuration settings in your
@@ -50,7 +50,7 @@ The following example demonstrates how to add configuration settings in your
 version on the default configuration, you must update your application servlets
 and dependencies to include the `Jakarta` namespace. To learn more about your
 configuration options, see [Upgrade an existing
-application](../upgrade-java-runtime.md).
+application](../upgrade-java-runtime).
 
 Add the following settings in your `appengine-web.xml` file depending on the
 Java version:
@@ -111,7 +111,7 @@ and set it to `true`:
 ```xml <app-engine-apis>true</app-engine-apis> ```
 
 To deploy your Java 25 app, run the [`mvn
-appengine:deploy`](../maven-reference.md) command, or the [`gcloud app deploy
+appengine:deploy`](../maven-reference) command, or the [`gcloud app deploy
 ~/my_app/WEB-INF/appengine-web.xml `](https://cloud.google.com/sdk/gcloud/reference/app/deploy) command
 on a compiled and staged web application.
 
@@ -184,18 +184,18 @@ second-generation Java runtime and your app uses legacy bundled services:
 
 * To test the legacy bundled services capabilities in your second-generation
 Java app, you can use the [local development
-server](../../tools/using-local-server.md).
+server](../../tools/using-local-server).
 * Unlike the Java 8 runtime, the second-generation Java runtimes
 include JVM as part of the instance memory. If you see memory-related errors in
 the logs, consider increasing the instance class size in your
-[`appengine-web.xml`](../config/appref-xml.md#syntax) file.
+[`appengine-web.xml`](../config/appref-xml#syntax) file.
 * If your application is trying to call an API which is not
 enabled for the second-generation Java runtimes, it will receive a
 `com.google.apphosting.api.ApiProxy$FeatureNotEnabledException` error.
 * All applications are assumed to be thread safe in the second-generation Java
 runtimes. You must remove the `threadsafe` element in your `app.yaml` or
 `appengine-web.xml` file when [Migrate from Java 8 to the latest Java
-runtime](../../../java-differences.md#key-differences).
+runtime](../../../java-differences#key-differences).
 
 ## Example (Cloud Datastore)
 
