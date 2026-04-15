@@ -1,0 +1,133 @@
+<!--
+ Copyright 2021 Google LLC
+
+ Licensed under the Apache License, Version 2.0 (the "License");
+ you may not use this file except in compliance with the License.
+ You may obtain a copy of the License at
+
+     https://www.apache.org/licenses/LICENSE-2.0
+
+ Unless required by applicable law or agreed to in writing, software
+ distributed under the License is distributed on an "AS IS" BASIS,
+ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+ See the License for the specific language governing permissions and
+ limitations under the License.
+-->
+
+<html devsite>
+  <head>
+    <title>NDB Transactions</title>
+    <meta name="project_path" value="/appengine/docs/standard/_project.yaml" />
+    <meta name="book_path" value="/appengine/docs/standard/_book.yaml" />
+  </head>
+  <body>
+
+
+
+
+
+<p>Not applicable to this runtime.</p>
+
+<p>A transaction is an operation or set of operations that are
+   guaranteed to be atomic, which means that transactions are never
+   partially applied. Either all of the operations in the transaction
+   are applied, or none of them are applied. Transactions have a
+   maximum duration of 60 seconds with a 10 second idle expiration
+   time after 30 seconds.</p>
+<p>
+   Using the <a href="async">NDB asynchronous API</a>,
+   an application can manage multiple
+   transactions simultaneously if they are independent.
+   The synchronous API offers a simplified API using the
+   <code>@ndb.transactional()</code> decorator.
+   The decorated function is executed in the context of the transaction.</p>
+
+<p>If the transaction "collides" with another, it fails; NDB automatically
+   retries such failed transactions a few times.
+   The function may be called multiple times if the transaction
+   is retried. There is a limit (default 3) to the number of retries
+   attempted; if the transaction still does not succeed, NDB
+   raises <code>TransactionFailedError</code>. You can change the retry
+   count by passing <code>retries=<var>N</var></code> to the
+   <code>transactional()</code> decorator.
+   A retry count of 0 means the transaction
+   is attempted once but not retried if it fails; a retry count of
+   <var>N</var> means that the transaction may be attempted a total of
+   <var>N</var>+1 times. Example:
+
+<p>In transactions, only ancestor queries are allowed.
+   By default, a transaction can only work with entities in the
+   same entity group (entities whose keys have the same "ancestor").
+
+<p>You can specify cross-group ("XG") transactions (which allow up to twenty-five entity groups), by
+  passing <code>xg=True</code>:
+
+<p>Cross-group transactions operate across multiple entity groups, and behave
+like single-group transactions, but don't fail if code tries to update
+entities from more than one entity group.
+
+<p>If the function raises an exception,
+   the transaction is immediately aborted and NDB re-raises the
+   exception so that the calling code sees it.
+   You can force a transaction to fail silently by raising the
+   <code>ndb.Rollback</code> exception (the
+   function call returns <code>None</code>
+   in this case). There is no mechanism to force a retry.
+
+<p>You might have a function that you don't always want to
+   run in a transaction. Instead of decorating such a function
+   with <code>@ndb.transactional</code>, pass it as a callback
+   function to <code>ndb.transaction()</code>
+
+<p>To test whether some code is running inside a transaction,
+   use the
+   <code><a href="functions#in_transaction">in_transaction()</a></code>
+   function.
+
+<p>You can specify how a "transactional" function should behave if invoked
+   by code that's already in a transaction. The
+   <code>@ndb.non_transactional</code> decorator specifies that a function
+   should not run in a transaction; if called in a transaction, it runs
+   outside the transaction. The <code>@ndb.transactional</code> decorator
+   and <code>ndb.transaction</code> function take a
+   <code>propagation</code> keyword argument. For example, if a function
+   should start a new, independent transaction, decorate it like so:
+
+<p>The propagation types are listed with the other
+   <a href="functions#context_options">Context Options and
+   Transaction Options</a>
+
+<p>Transaction behavior and NDB's caching behavior can combine to confuse you
+   if you don't know what's going on.
+   If you modify an entity inside a transaction but have not yet committed
+   the transaction, then NDB's context cache has the modified value but the
+   underlying datastore still has the unmodified value.
+
+<h2 id="Transactional_task_enqueuing">Transactional task enqueuing</h2>
+
+<p>You can enqueue a task as part of a Datastore transaction, so
+   that the task is only enqueued if the
+   transaction is committed successfully. If the transaction does not
+   get committed, the task is not enqueued. If the
+   transaction does get committed, the task is
+   enqueued. Once enqueued, the task will not execute
+   immediately, so the task is not atomic with the transaction. Still,
+   once enqueued, the task will retry until it succeeds. This applies
+   to any task enqueued during a decorated function.
+
+<p>Transactional tasks are useful because they allow you to combine
+   non-Datastore actions to a transaction that depends on the
+   transaction succeeding (such as sending an email to confirm a
+   purchase). You can also tie Datastore actions to the transaction,
+   such as to commit changes to entity groups outside of the
+   transaction if and only if the transaction succeeds.
+
+<p>An application cannot insert more than
+   five <a href="/appengine/docs/standard/services/taskqueue/#Python_Tasks_within_transactions">transactional
+   tasks</a>
+   into <a href="/appengine/docs/standard/services/taskqueue/#Python_Queue_concepts">task
+   queues</a> during a single transaction. Transactional tasks must
+   not have user-specified names.
+
+  </body>
+</html>
